@@ -1,0 +1,75 @@
+<svg fill="none" viewBox="0 0 900 220" width="900" height="220" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="neonGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7928CA" />
+      <stop offset="50%" stop-color="#A855F7" />
+      <stop offset="100%" stop-color="#FF0080" />
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+    <style>
+      .bg { fill: #0d1117; }
+      .grid { stroke: rgba(168, 85, 247, 0.12); stroke-width: 1; }
+      .scanline {
+        fill: url(#neonGrad);
+        opacity: 0.18;
+        animation: scan 4s ease-in-out infinite;
+      }
+      .ring {
+        stroke: url(#neonGrad);
+        stroke-width: 1.5;
+        stroke-dasharray: 80 180;
+        transform-origin: 450px 110px;
+        animation: spin 10s linear infinite;
+        opacity: 0.5;
+      }
+      .title {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        font-size: 46px;
+        font-weight: 800;
+        letter-spacing: 6px;
+        fill: #ffffff;
+        filter: url(#glow);
+        animation: pulseText 3s ease-in-out infinite;
+      }
+      .sub {
+        font-family: "JetBrains Mono", monospace;
+        font-size: 13px;
+        letter-spacing: 3px;
+        fill: #c9d1d9;
+      }
+      .accent-line {
+        stroke: url(#neonGrad);
+        stroke-width: 2;
+        stroke-dasharray: 320;
+        stroke-dashoffset: 320;
+        animation: draw 2.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+      }
+      @keyframes scan {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(216px); }
+      }
+      @keyframes spin {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      @keyframes pulseText {
+        0%, 100% { opacity: 0.92; }
+        50% { opacity: 1; }
+      }
+      @keyframes draw {
+        to { stroke-dashoffset: 0; }
+      }
+    </style>
+  </defs>
+
+  <rect width="900" height="220" rx="14" class="bg" stroke="#30363d" stroke-width="1" />
+  <path d="M0 55 H900 M0 110 H900 M0 165 H900 M150 0 V220 M300 0 V220 M450 0 V220 M600 0 V220 M750 0 V220" class="grid" />
+  <circle cx="450" cy="110" r="95" class="ring" />
+  <rect x="0" y="0" width="900" height="4" class="scanline" />
+  <text x="450" y="102" text-anchor="middle" class="title">VALENTINO FLORES</text>
+  <line x1="290" y1="122" x2="610" y2="122" class="accent-line" />
+  <text x="450" y="150" text-anchor="middle" class="sub">FOUNDER @ ATRIO EVENT INTELLIGENCE  •  TECH &amp; PRODUCT</text>
+</svg>
