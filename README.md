@@ -73,4 +73,32 @@
 ### `// 03. LIVE_TELEMETRY`
 
 <p align="center">
-  <img src="
+  <img src="https://streak-stats.demolab.com?user=valentinofloresponce-bit&theme=radical&hide_border=true&border_radius=12&background=0D1117&stroke=7928CA&ring=FF0080&fire=FF0080&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FF0080&sideLabels=A855F7&dates=C9D1D9" alt="GitHub Streak" height="175"/>
+</p>
+
+<p align="center">
+  <img src="https://github-stats-extended.vercel.app/api?username=valentinofloresponce-bit&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=FF0080&icon_color=A855F7&text_color=C9D1D9&border_radius=12" width="49%" alt="GitHub Stats"/>
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=valentinofloresponce-bit&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=FF0080&text_color=C9D1D9&border_radius=12" width="49%" alt="Top Languages"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=valentinofloresponce-bit&bg_color=0d1117&color=a855f7&line=ff0080&point=ffffff&area=true&area_color=7928ca&hide_border=true" width="100%" alt="Contribution Graph"/>
+</p>
+
+<br/>
+<img src="./divider-fx.svg" width="100%"/>
+<br/>
+
+### `// 04. CONTRIBUTION_MATRIX`
+
+<p align="center">
+  <img src="./github-snake.svg" width="100%" alt="GitHub Contribution Snake"/>
+</p>
+
+<br/>
+<img src="./divider-fx.svg" width="100%"/>
+<br/>
+
+<div align="center">
+  <sub><b>VALENTINO FLORES PONCE</b>  •  LIMA, PERU  •  2026</sub>
+</div>
