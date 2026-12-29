@@ -2,7 +2,7 @@
   <img src="./header-fx.svg" width="100%" alt="Valentino Flores FX Header"/>
   <br/><br/>
   <a href="https://atrioevent.com">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2500&pause=900&color=FF0080&center=true&vCenter=true&width=680&lines=%3E+BUILDING_ATRIO_EVENT_INTELLIGENCE_%5BACTIVE%5D;%3E+AUTOMATION+%7C+MOTION_UX+%7C+CLOUD_SYSTEMS;%3E+MINIMALIST_STRUCTURE_%2B_HIGH_PRECISION" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2500&pause=900&color=FF0080¢er=true&vCenter=true&width=480&lines=%3E+BUILDING_ATRIO_EVENT_INTELLIGENCE;%3E+AUTOMATION+%7C+MOTION_UX+%7C+CLOUD;%3E+MINIMALIST_STRUCTURE_%2B_PRECISION" alt="Typing SVG" />
   </a>
   <br/><br/>
   <a href="https://atrioevent.com" target="_blank">
@@ -31,7 +31,7 @@
     <td width="55%" valign="top">
       <p>
         <b>Valentino Flores Ponce</b><br/>
-        <sub>📍 Lima, Peru &nbsp;•&nbsp; Founder & Builder</sub>
+        <sub>📍 Lima, Peru  •  Founder & Builder</sub>
       </p>
       <p>
         Enfocado en construir productos digitales, sistemas de automatización y experiencias web con <b>estética minimalista</b> y precisión técnica. Actualmente liderando <b><a href="https://atrioevent.com">ATRIO Event Intelligence</a></b>.
@@ -56,7 +56,15 @@
   </tr>
 </table>
 
+<br/>
+
+<a href="https://atrioevent.com" target="_blank">
+  <img src="./atrio-card.svg" width="100%" alt="ATRIO Event Intelligence"/>
+</a>
+
+<br/>
 <img src="./divider-fx.svg" width="100%"/>
+<br/>
 
 ### `// 02. TECH_STACK`
 
@@ -64,31 +72,11 @@
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,python,supabase,cloudflare,git,github,vscode&theme=dark" />
 </p>
 
+<br/>
 <img src="./divider-fx.svg" width="100%"/>
+<br/>
 
 ### `// 03. LIVE_TELEMETRY`
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=valentinofloresponce-bit&theme=radical&hide_border=true&border_radius=12&background=0D1117&stroke=7928CA&ring=FF0080&fire=FF0080&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FF0080&sideLabels=A855F7&dates=C9D1D9" alt="GitHub Streak" height="175"/>
-</p>
-
-<p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=valentinofloresponce-bit&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=FF0080&icon_color=A855F7&text_color=C9D1D9&border_radius=12" height="165"/>
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=valentinofloresponce-bit&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=FF0080&text_color=C9D1D9&border_radius=12" height="165"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=valentinofloresponce-bit&bg_color=0d1117&color=a855f7&line=ff0080&point=ffffff&area=true&area_color=7928ca&hide_border=true" width="95%" alt="Contribution Graph"/>
-</p>
-
-<img src="./divider-fx.svg" width="100%"/>
-
-### `// 04. CONTRIBUTION_MATRIX`
-
-<p align="center">
-  <img src="./github-snake.svg" width="100%" alt="GitHub Contribution Snake"/>
-</p>
-</p>
-
-<img src="./divider-fx.svg" width="100%"/>
- 
+  <img src="
