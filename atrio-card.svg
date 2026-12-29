@@ -1,0 +1,77 @@
+<svg fill="none" viewBox="0 0 900 175" width="900" height="175" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="atrioBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7928CA" />
+      <stop offset="50%" stop-color="#A855F7" />
+      <stop offset="100%" stop-color="#FF0080" />
+    </linearGradient>
+    <linearGradient id="shine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0" />
+      <stop offset="50%" stop-color="#ff0080" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#7928ca" stop-opacity="0" />
+    </linearGradient>
+    <style>
+      .card { fill: #0d1117; stroke: url(#atrioBorder); stroke-width: 1.5; }
+      .grid { stroke: rgba(168, 85, 247, 0.08); stroke-width: 1; }
+      .sweep {
+        fill: url(#shine);
+        animation: sweep 5s ease-in-out infinite;
+      }
+      .dot {
+        fill: #FF0080;
+        animation: blink 1.8s ease-in-out infinite;
+      }
+      .title {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        font-size: 26px;
+        font-weight: 800;
+        letter-spacing: 1px;
+        fill: #ffffff;
+      }
+      .tag {
+        font-family: "JetBrains Mono", monospace;
+        font-size: 11px;
+        font-weight: 600;
+        letter-spacing: 1.5px;
+        fill: #A855F7;
+      }
+      .desc {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        font-size: 15px;
+        fill: #c9d1d9;
+      }
+      .link {
+        font-family: "JetBrains Mono", monospace;
+        font-size: 13px;
+        font-weight: 600;
+        fill: #FF0080;
+      }
+      @keyframes sweep {
+        0% { transform: translateX(-450px); }
+        100% { transform: translateX(950px); }
+      }
+      @keyframes blink {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.25; }
+      }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="898" height="173" rx="14" class="card" />
+  <path d="M0 44 H900 M0 88 H900 M0 132 H900 M180 0 V175 M360 0 V175 M540 0 V175 M720 0 V175" class="grid" />
+  <rect x="0" y="0" width="320" height="175" class="sweep" />
+
+  
+  <rect x="38" y="28" width="118" height="24" rx="12" fill="rgba(255,0,128,0.12)" stroke="#FF0080" stroke-width="1" />
+  <circle cx="54" cy="40" r="4" class="dot" />
+  <text x="66" y="44" class="tag" style="fill:#FF0080;">LIVE PRODUCT</text>
+
+  
+  <text x="38" y="88" class="title">ATRIO Event Intelligence</text>
+  <text x="38" y="116" class="desc">Tecnología para eventos e invitaciones digitales de lujo — diseño editorial, RSVP inteligente y WhatsApp.</text>
+  <text x="38" y="148" class="link">atrioevent.com ↗</text>
+
+  
+  <text x="860" y="44" text-anchor="end" class="tag">FEATURED VENTURE // 01</text>
+  <text x="860" y="148" text-anchor="end" class="tag" style="fill:#8b949e;">EVENT TECH • UX • AUTOMATION</text>
+</svg>
