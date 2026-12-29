@@ -32,11 +32,32 @@
 <!-- Bio estilo JSON -->
 ### `> whoami`
 
-```json
-{
-  "name": "Valentino Flores Ponce",
-  "location": "Lima, Peru",
-  "current_focus": "ATRIO Event Intelligence ([https://atrioevent.com](https://atrioevent.com))",
-  "interests": ["Luxury Event Tech", "Digital Products", "Automation", "Web & Cloud"],
-  "design_philosophy": "Minimalist structure, high precision, zero clutter."
-}
+<table align="center" width="100%">
+  <tr>
+    <td width="55%" valign="top">
+      <p>
+        <b>Valentino Flores Ponce</b><br/>
+        <sub>📍 Lima, Peru &nbsp;•&nbsp; Founder & Builder</sub>
+      </p>
+      <p>
+        Enfocado en construir productos digitales, sistemas de automatización y experiencias web con <b>estética minimalista</b> y precisión técnica. Actualmente liderando <b><a href="https://atrioevent.com">ATRIO Event Intelligence</a></b>.
+      </p>
+      <blockquote>
+        <i>"Minimalist structure, high precision, zero clutter."</i>
+      </blockquote>
+    </td>
+    <td width="45%" valign="top">
+      <p><b>⚡ Focus Areas</b></p>
+      <p>
+        <img src="https://img.shields.io/badge/Luxury_Event_Tech-7928CA?style=flat-square&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Digital_Products-FF0080?style=flat-square&logoColor=white"/><br/>
+        <img src="https://img.shields.io/badge/Automation-A855F7?style=flat-square&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Web_%26_Cloud-0D1117?style=flat-square&logo=cloudflare&logoColor=FF0080"/>
+      </p>
+      <p><b>🚀 Current Status</b></p>
+      <p>
+        <img src="https://img.shields.io/badge/Building-ATRIO_Event_Intelligence-FF0080?style=flat-square"/>
+      </p>
+    </td>
+  </tr>
+</table>
