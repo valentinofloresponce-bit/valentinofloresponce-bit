@@ -1,12 +1,6 @@
 <div align="center">
   <img src="./header-fx.svg" width="100%" alt="Valentino Flores FX Header"/>
   <br/><br/>
-  <a href="https://atrioevent.com">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2500&pause=900&color=FF0080¢er=true&vCenter=true&width=480&lines=%3E+BUILDING_ATRIO_EVENT_INTELLIGENCE;%3E+AUTOMATION+%7C+MOTION_UX+%7C+CLOUD;%3E+MINIMALIST_STRUCTURE_%2B_PRECISION" alt="Typing SVG" />
-  </a>
-  <br/><br/>
-  <a href="https://atrioevent.com" target="_blank">
-    <img src="https://img.shields.io/badge/ATRIO_Event_Intelligence-7928CA?style=for-the-badge&logo=sparkles&logoColor=white"/>
   </a>
   <a href="https://github.com/valentinofloresponce-bit" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=FF0080"/>
