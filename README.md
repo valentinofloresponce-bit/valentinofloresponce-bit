@@ -86,11 +86,8 @@
 ### `// 04. CONTRIBUTION_MATRIX`
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/valentinofloresponce-bit/valentinofloresponce-bit/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/valentinofloresponce-bit/valentinofloresponce-bit/output/github-contribution-grid-snake.svg" />
-    <img alt="github-snake" src="https://raw.githubusercontent.com/valentinofloresponce-bit/valentinofloresponce-bit/output/github-contribution-grid-snake-dark.svg" />
-  </picture>
+  <img src="./github-snake.svg" width="100%" alt="GitHub Contribution Snake"/>
+</p>
 </p>
 
 <img src="./divider-fx.svg" width="100%"/>
