@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./header-fx.svg" width="100%" alt="Valentino Flores FX Header"/>
+  <img src="./hero-3d-v2.svg" width="100%" alt="Valentino Flores FX Header"/>
   <br/><br/>
   </a>
   <a href="https://github.com/valentinofloresponce-bit" target="_blank">
@@ -61,7 +61,8 @@
 <br/>
 
 ### `// 02. TECH_STACK`
-
+<br/>
+<img src="./pipeline-fx.svg" width="100%" alt="System Pipeline"/>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,python,supabase,cloudflare,git,github,vscode&theme=dark" />
 </p>
