@@ -13,8 +13,8 @@
 <!-- Badges de contacto / redes -->
 <p align="center">
   <a href="https://github.com/valentinofloresponce-bit"><img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=FF0080"/></a>
-  <a href="https://linkedin.com/in/valentinofloresponce-bit"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=A855F7"/></a>
-  <a href="https://tu-web.com"><img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=FF0080"/></a>
+  <a href="https://linkedin.com/in/valentinofponce"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=A855F7"/></a>
+  <a href="https://atrioevent.com"><img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=FF0080"/></a>
   <img src="https://komarev.com/ghpvc/?username=valentinofloresponce-bit&color=7928ca&style=for-the-badge&label=VIEWS" alt="Views"/>
 </p>
 
